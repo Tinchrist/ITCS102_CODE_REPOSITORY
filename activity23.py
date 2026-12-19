@@ -23,8 +23,7 @@ while True:
             con = input("Do you want to CONTINUE? -->  ").lower()
             if con == "yes":
                 continue
-            else:
-                break   
+        
                 
         rem = input('Do you want to remove something? yes/no ').lower()
             if rem == 'yes':
@@ -44,8 +43,6 @@ while True:
             con = input("Do you want to CONTINUE? -->  ").lower()
             if con == "yes":
                 continue
-            else:
-                break   
                 
         elif choice == 3:
             print("FANTASY")
@@ -56,8 +53,6 @@ while True:
             con = input("Do you want to CONTINUE? -->  ").lower()
             if con == "yes":
                 continue
-            else:
-                break   
 
         elif choice == 4:
             print("ADVENTURE")
@@ -67,9 +62,7 @@ while True:
             print(adventure)
             con = input("Do you want to CONTINUE? -->  ").lower()
             if con == "yes":
-                continue
-            else:
-                break       
+                continue       
                 
         elif choice == 5:
             print("THRILLER")
@@ -79,9 +72,7 @@ while True:
             print(thriller)
             con = input("Do you want to CONTINUE? -->  ").lower()
             if con == "yes":
-                continue
-            else:
-                break                  
+                continue                  
 
         else:
             print("INVALID ANSWER.")
