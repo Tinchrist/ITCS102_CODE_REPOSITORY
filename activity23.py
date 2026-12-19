@@ -43,6 +43,14 @@ while True:
                 con = input(' Do you wish to continue? yes/no ').lower()
                 if con == 'yes':
                     continue
+                    
+            rem = input('Do you want to remove something? yes/no ').lower()
+            if rem == 'yes':
+                title = input(' Enter the anime that you want to remove: ')
+                isekai.remove(title)
+                print(isekai)
+            else:
+                break
                 
         elif choice == 3:
                 print (' Genre: Fantasy')
@@ -53,7 +61,15 @@ while True:
                 con = input(' Do you wish to continue? yes/no ').lower()
                 if con == 'yes':
                     continue
-
+                    
+            rem = input('Do you want to remove something? yes/no ').lower()
+            if rem == 'yes':
+                title = input(' Enter the anime that you want to remove: ')
+                fantasy.remove(title)
+                print(fantasy)
+            else:
+                break
+                
         elif choice == 4:
                 print (' Genre: Adventure')
                 title = input('\n Please input the title of the anime---> ')
@@ -64,6 +80,14 @@ while True:
                 if con == 'yes':
                     continue
                     
+            rem = input('Do you want to remove something? yes/no ').lower()
+            if rem == 'yes':
+                title = input(' Enter the anime that you want to remove: ')
+                adventure.remove(title)
+                print(adventure)
+            else:
+                break
+                
         elif choice == 5:
                 print (' Genre: Thriller')
                 title = input('\n Please input the title of the anime---> ')
@@ -73,7 +97,15 @@ while True:
                 con = input(' Do you wish to continue? yes/no ').lower()
                 if con == 'yes':
                     continue
-   
+                    
+            rem = input('Do you want to remove something? yes/no ').lower()
+            if rem == 'yes':
+                title = input(' Enter the anime that you want to remove: ')
+                thriller.remove(title)
+                print(thriller)
+            else:
+                break
+                
         else:
             print('INVALID choice')
     else:
