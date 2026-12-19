@@ -4,6 +4,8 @@ korean = []
 isekai = []
 adventure = []
 fantasy = []
+thriller = []
+
 
 while True:
     ans = input("Do you watch or read any anime ? yes / no --->").lower()
