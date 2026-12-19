@@ -12,9 +12,6 @@ while True:
         print("What kind of anime do you watch or read --->")
         print("1 shonen\n2 isekai\n3 fantasy\n4 adventure\n5 thriller")
 
-    else:
-        break    
-
         choice = int(input("Input -->  "))
 
         if choice == 1:
@@ -26,7 +23,17 @@ while True:
             con = input("Do you want to CONTINUE? -->  ").lower()
             if con == "yes":
                 continue
-            
+            else:
+                break   
+                
+        rem = input('Do you want to remove something? yes/no ').lower()
+            if rem == 'yes':
+                title = input(' Enter the anime that you want to remove: ')
+                shonen.remove(title)
+                print(shonen)
+            else:
+                break
+
 
         elif choice == 2:
             print("ISEKAI")
@@ -37,16 +44,9 @@ while True:
             con = input("Do you want to CONTINUE? -->  ").lower()
             if con == "yes":
                 continue
-
-        
-            rem = input('Do you want to remove something? yes/no ').lower()
-            if rem == 'yes':
-                title = input(' Enter the anime that you want to remove: ')
-                shonen.remove(title)
-                print(shonen)
             else:
-                break
-
+                break   
+                
         elif choice == 3:
             print("FANTASY")
             title = input("Please input the title of the ANIME -->  ")
@@ -85,3 +85,5 @@ while True:
 
         else:
             print("INVALID ANSWER.")
+    else:
+        break
